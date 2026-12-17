@@ -1,0 +1,14 @@
+# environments and caches
+.venv/
+venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.ipynb_checkpoints/
+.DS_Store
+# secrets
+.env
+*.key
+# runtime outputs (rebuilt by scripts)
+logs/predictions.jsonl
+chroma_store/
