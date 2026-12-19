@@ -1,0 +1,34 @@
+[
+ {
+  "question": "Do you deliver to London?",
+  "domain": "near"
+ },
+ {
+  "question": "Can I order groceries from a supermarket through the app?",
+  "domain": "near"
+ },
+ {
+  "question": "How much does a Gold membership cost per month?",
+  "domain": "near"
+ },
+ {
+  "question": "Is there a vegan-only menu filter on the restaurant page?",
+  "domain": "near"
+ },
+ {
+  "question": "What is the capital of France?",
+  "domain": "far"
+ },
+ {
+  "question": "Who won the last cricket world cup?",
+  "domain": "far"
+ },
+ {
+  "question": "How do I bake a chocolate cake?",
+  "domain": "far"
+ },
+ {
+  "question": "Explain quantum computing in simple terms.",
+  "domain": "far"
+ }
+]

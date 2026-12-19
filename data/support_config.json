@@ -1,0 +1,5 @@
+{
+ "similarity_threshold": 0.25,
+ "retriever": "hybrid",
+ "embedder": "TF-IDF stand-in (word unigrams, English stop words, L2-normalised)"
+}
